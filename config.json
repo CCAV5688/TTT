@@ -5,7 +5,7 @@
    "tag": "vless-in",
    "listen": "::",
    "listen_port": 8080,
-   "users": [{ "uuid": "9d8af7e1-7396-4786-990b-bb26903fa188" }],
+   "users": [{ "uuid": "00000000-0000-0000-0000-000000000000" }],
    "transport": { "type": "ws", "path": "/chat" }
  }],
  "outbounds": [{ "type": "direct", "tag": "direct" }]
